@@ -12,7 +12,7 @@ int main() {
 
     sum = num1 + num2;
 
-    cout << "Sum = " << sum << endl;
+    cout << "Sum  of two number= " << sum << endl;
 
     return 0;
 }
